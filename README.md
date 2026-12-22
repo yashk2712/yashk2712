@@ -36,7 +36,7 @@ I enjoy working with APIs, databases, backend architecture and solving engineeri
 
 ### 🚀 Featured Projects
 
-**1. Nestly — Property Rental & Booking System**
+**1. [Nestly — Property Rental & Booking System](https://github.com/yashk2712/Nestly---A-Property-Rental-Booking-System)**
 
 A backend-focused property rental and booking application built using Node.js, Express.js and PostgreSQL.
 
@@ -48,7 +48,7 @@ A backend-focused property rental and booking application built using Node.js, E
 
 **Tech:** Node.js · Express.js · PostgreSQL · Prisma · Redis · Docker
 
-**2. FlightHub API — Flight Management Backend**
+**2. [FlightHub API — Flight Management Backend](https://github.com/yashk2712/FlightHubAPI)**
 
 A RESTful API built to strengthen backend fundamentals and understand modular application architecture.
 
@@ -78,7 +78,7 @@ A RESTful API built to strengthen backend fundamentals and understand modular ap
 ### 📫 Connect With Me
 
 - **GitHub:** [@yashk2712](https://github.com/yashk2712)
-- **LinkedIn:** [Add your LinkedIn URL]
+- **LinkedIn:** [Yash Kulkarni](https://www.linkedin.com/in/yash-kulkarni-174454335/)
 - **Email:** kulkarniyash271206@gmail.com
 
 ---
