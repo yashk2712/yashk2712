@@ -12,6 +12,7 @@ I enjoy working with APIs, databases, backend architecture and solving engineeri
 - JavaScript
 - Java
 - C
+- TypeScript (Learning)
 
 **Backend Development**
 - Node.js
@@ -46,7 +47,7 @@ A backend-focused property rental and booking application built using Node.js, E
 - Containerized the API, PostgreSQL and Redis using Docker Compose.
 - Added API documentation and automated testing with Swagger and Jest.
 
-**Tech:** Node.js · Express.js · PostgreSQL · Prisma · Redis · Docker
+**Tech Stack:** Node.js · Express.js · PostgreSQL · Prisma · Redis · Docker
 
 **2. [FlightHub API — Flight Management Backend](https://github.com/yashk2712/FlightHubAPI)**
 
@@ -57,30 +58,30 @@ A RESTful API built to strengthen backend fundamentals and understand modular ap
 - Built reusable middleware and request validation.
 - Deployed using Render and MongoDB Atlas.
 
-**Tech:** Node.js · Express.js · MongoDB · Mongoose
+**Tech Stack:** Node.js · Express.js · MongoDB · Mongoose
 
-### 3. Distributed Job Processing Engine 🚧
+**3. [Distributed Job Processing Engine](https://github.com/yashk2712/distributed-job-processing-engine) 🚧**
+
 **Status:** In Progress
 
-A distributed background job processing platform designed to handle reliable job execution through independent workers, queue coordination, and persistent job storage.
+A distributed background job processing system designed to handle reliable job execution through independent workers, queue coordination and persistent job storage.
 
-**Planned capabilities:**
-- Concurrent job processing with independent workers.
-- Reliable job delivery and retry mechanisms.
+**Planned Capabilities:**
+- Concurrent job processing using independent workers.
+- Reliable job delivery with retry mechanisms and exponential backoff.
 - Job lifecycle tracking and execution status management.
 - Idempotency and failure handling.
+- Transactional outbox pattern for reliable job dispatch.
 - Horizontal worker scaling and performance monitoring.
 
-**Tech Stack:** TypeScript · Node.js · Express · PostgreSQL · Redis · BullMQ · Docker
-
-[View Repository](https://github.com/yashk2712/distributed-job-processing-engine)
-
+**Planned Tech Stack:** Bun · TypeScript · Express.js · PostgreSQL · Redis · BullMQ · Docker Compose
 
 ### 🌱 Currently Learning
 
 - TypeScript and strongly typed backend development.
 - Node.js internals and advanced backend concepts.
 - Database transactions, concurrency and system reliability.
+- Distributed systems and background job processing.
 - Applied AI integration in backend applications.
 
 ### 🎯 Areas of Interest
