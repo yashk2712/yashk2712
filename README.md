@@ -59,6 +59,23 @@ A RESTful API built to strengthen backend fundamentals and understand modular ap
 
 **Tech:** Node.js · Express.js · MongoDB · Mongoose
 
+### 3. Distributed Job Processing Engine 🚧
+**Status:** In Progress
+
+A distributed background job processing platform designed to handle reliable job execution through independent workers, queue coordination, and persistent job storage.
+
+**Planned capabilities:**
+- Concurrent job processing with independent workers.
+- Reliable job delivery and retry mechanisms.
+- Job lifecycle tracking and execution status management.
+- Idempotency and failure handling.
+- Horizontal worker scaling and performance monitoring.
+
+**Tech Stack:** TypeScript · Node.js · Express · PostgreSQL · Redis · BullMQ · Docker
+
+[View Repository](https://github.com/yashk2712/distributed-job-processing-engine)
+
+
 ### 🌱 Currently Learning
 
 - TypeScript and strongly typed backend development.
